@@ -1,7 +1,7 @@
 class Termide < Formula
   desc "Cross-platform terminal IDE, file manager and virtual terminal"
   homepage "https://github.com/termide/termide"
-  version "0.52.1"
+  version "0.52.2"
   license "MIT"
 
   livecheck do
@@ -11,25 +11,25 @@ class Termide < Formula
 
   on_macos do
     on_intel do
-      url "https://github.com/termide/termide/releases/download/0.52.1/termide-0.52.1-x86_64-apple-darwin.tar.gz"
-      sha256 "1cc806cec85dcacbd808ba575dea393ff0a71a713ddfdb2d59983c1441d29233"
+      url "https://github.com/termide/termide/releases/download/0.52.2/termide-0.52.2-x86_64-apple-darwin.tar.gz"
+      sha256 "8f5954601a12ebe222085740a181304b38d8766450ed05a07cb2b081db33b46b"
     end
 
     on_arm do
-      url "https://github.com/termide/termide/releases/download/0.52.1/termide-0.52.1-aarch64-apple-darwin.tar.gz"
-      sha256 "abb801c75e7bdcfbff3f724d93dfbe50a328613aca76c273da7a730e6d2ecefd"
+      url "https://github.com/termide/termide/releases/download/0.52.2/termide-0.52.2-aarch64-apple-darwin.tar.gz"
+      sha256 "5b31b16879e76a636bdd1951e6c7103c842c427e819c6a6f3014028e1cbc9477"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/termide/termide/releases/download/0.52.1/termide-0.52.1-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "7308fb43f9cdef2981e246619ab1c803a84dafd2f0c0e1cdd43bef9ed351bf99"
+      url "https://github.com/termide/termide/releases/download/0.52.2/termide-0.52.2-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "9aff72b26820f7a35b585f777a880167878697363cba26a29850ae2732935598"
     end
 
     on_arm do
-      url "https://github.com/termide/termide/releases/download/0.52.1/termide-0.52.1-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "579443bba5370270c382a13d30726ed2d02658b3c8cf44c63da774f32f032fdb"
+      url "https://github.com/termide/termide/releases/download/0.52.2/termide-0.52.2-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "f74ae70f681dde9854d034d84d2084cd2918c67f1b6ad8a7251e1b8048c76d75"
     end
   end
 
