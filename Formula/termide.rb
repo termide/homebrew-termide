@@ -12,24 +12,24 @@ class Termide < Formula
   on_macos do
     on_intel do
       url "https://github.com/termide/termide/releases/download/0.53.0/termide-0.53.0-x86_64-apple-darwin.tar.gz"
-      sha256 "9f877a98945fb9d7faa911c808195eff455d0ac1df69443492f0f277bfd332d5"
+      sha256 "f03e3a9867ef2ff84b359d3067db1bd9b1402e17970608bc3bf2f6003777919a"
     end
 
     on_arm do
       url "https://github.com/termide/termide/releases/download/0.53.0/termide-0.53.0-aarch64-apple-darwin.tar.gz"
-      sha256 "6e6865561eb4fa043734148c5f8e91f1d94d8dd8799dff166d2f11cbd82282be"
+      sha256 "6c072696fa5e1889a1c6fbe6995dfeb7aa0e273bad9ccd5856af94c24baba40f"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/termide/termide/releases/download/0.53.0/termide-0.53.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "3cb4942fa6f2a09f59e92d61cec67342d18511f6832f5996d67800ee8af0e4f8"
+      sha256 "4af22999cb2e3b20072c799de604e1f5cef9a893af267a5926e61f51cb503a9f"
     end
 
     on_arm do
       url "https://github.com/termide/termide/releases/download/0.53.0/termide-0.53.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "9816034b7d2081308f81787a165cd14463f313856bc493febceb9bb80f83ce1e"
+      sha256 "9a3bef2c87de9b625de3e92609c5677fc433a21936b9580d447682ed404ef1e0"
     end
   end
 
